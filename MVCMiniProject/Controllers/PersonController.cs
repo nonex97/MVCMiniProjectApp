@@ -3,7 +3,7 @@ using Microsoft.AspNetCore.Mvc;
 
 namespace MVCMiniProject.Controllers
 {
-    public class Person : Controller
+    public class PersonController : Controller
     {
         // GET: Person
         public ActionResult Index()

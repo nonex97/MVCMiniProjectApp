@@ -6,10 +6,4 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
-  <ItemGroup>
-    <Reference Include="DemoLibrary">
-      <HintPath>..\..\RazorMiniProjectApp\DemoLibrary\bin\Debug\net10.0\DemoLibrary.dll</HintPath>
-    </Reference>
-  </ItemGroup>
-
 </Project>
